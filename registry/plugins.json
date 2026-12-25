@@ -3227,16 +3227,19 @@
       "displayName": "AllWays 六方对账板",
       "displayNameEn": "AllWays Reconcile Board",
       "category": "商业",
-      "description": "面向财务团队的离线六方对账插件：科目余额、往来、银行流水等六方交叉核对，内置网络安全体检 netsec_guard、上下文套件与本地工作台，附 16 家厂商发行包与可公开安装的插件市场；数据不出本机。",
-      "descriptionEn": "Offline six-way reconciliation plugin for finance teams: cross-checks ledgers, balances, counterparties and bank statements, with an offline security audit (netsec_guard), local workbench and 16 vendor distribution packages. Data stays on-device.",
+      "description": "跨行业六相符对账引擎（v8.4）：六维互证、T0清/T0结、六本 Token 统计口径数据洞察账本、四组其他数据六本账（Token 构成/耗时/调用/费用）、离线网络安全体检、审计链、看板与 11 工具只读 MCP；全本地、零网络、数据不出本机。",
+      "descriptionEn": "Cross-industry six-way reconciliation engine (v8.4): six-dimension proof, T0 clear/settle, six Token-named data-insight ledgers, four six-ledger groups (Token mix, latency, invocation, cost), offline security audit, tamper-evident chain, dashboard and read-only MCP with 11 tools; fully local, zero network, on-device data.",
       "keywords": [
         "对账",
-        "财务",
-        "六方对账",
+        "六相符",
+        "T0清结",
+        "Token统计",
+        "六本账",
         "离线",
         "安全体检",
         "数据不出本机"
       ],
+      "version": "8.4.0",
       "homepage": "https://github.com/Songsong13667288759/six-way-reconcile",
       "addedAt": "2026-12-25",
       "trust": "external",
@@ -3245,7 +3248,7 @@
         "reviewedAt": "2026-12-25",
         "method": "manual"
       },
-      "sourceCommit": "c1f531ea532ab6d09790f7f1b9264f9f2ed3de2e",
+      "sourceCommit": "442ca217e0f6d2f7b8dea238563f943beb5476e3",
       "license": "MIT"
     }
   ]
